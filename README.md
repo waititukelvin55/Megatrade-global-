@@ -1,0 +1,2 @@
+# Megatrade-global-
+Binary trading
